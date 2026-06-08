@@ -12,7 +12,7 @@ FROM eclipse-temurin:17-jdk
 
 WORKDIR /app
 
-COPY --from=build /app/target/*.jar app.jar
+COPY --from=build /app/target/app-1.0.0.jar app.jar
 
 EXPOSE 8081
 
